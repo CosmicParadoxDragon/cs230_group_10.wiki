@@ -2,5 +2,5 @@
 
 ## Group Projects
 ### Case Study
-1. Case Summary [[Case Summary]]
+1. [[Case Summary]]
 2. 
