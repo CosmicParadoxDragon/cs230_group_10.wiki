@@ -3,8 +3,8 @@
 ## Group Projects
 
 ### [Entrepreneur and Ethics](http://borg.csueastbay.edu/~grewe/CS230/Projects/Proj_Company.html)
-1. [[Case Summary]]
-2. 
+1. 
+2. [[Cultural Policy]]
 
 
 ### Case Study
