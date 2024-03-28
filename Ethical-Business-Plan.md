@@ -11,7 +11,8 @@ Our core values include integrity, innovation, and inclusivity, with a mission t
 
 
 ## C. Strategy with Ethical Impacts AND Ethical Safeguards
-C.1 OKR 1: Expand our clientele base to include a variety of businesses across the globe.
+### OKR 1
+C.1: Expand our clientele base to include a variety of businesses across the globe.
 
 C.2 Metrics:
 * The acquisition of at least 10 new clients from a diverse range of businesses.
@@ -26,7 +27,8 @@ C.4 Ethical Safeguards:
 * Provide comprehensive security training to our employees on best security practices.
 * Collect and store only the minimal amount of data required for our services.
 
-C.1 OKR 2: The building of a professional network with technology service providers. We want to establish partnerships with technology vendors to gain access to exclusive tools and resources we can offer during our consulting with businesses. These tools and resources include resources on both the software and hardware level.
+### OKR 2
+C.1: The building of a professional network with technology service providers. We want to establish partnerships with technology vendors to gain access to exclusive tools and resources we can offer during our consulting with businesses. These tools and resources include resources on both the software and hardware level.
 
 C.2 Metrics: 
 * The establishment of partnerships with at least five technology vendors.
@@ -38,9 +40,10 @@ Conflicts of interest when recommending specific technological solutions. We may
 
 C.4 Ethical Safeguards:  
 * Disclose to our clients the potential relationships and financial interests that may influence our decision-making
-* Establish an independent review committee to evaluate our decisions of any potential conflicts and ensure the fair treatment of our clients.
+* Establish an independent review committee to evaluate our decisions on any potential conflicts and ensure the fair treatment of our clients.
 
-C.1 OKR 3: Enhance our service quality and client satisfaction.
+### OKR 3
+C.1: Enhance our service quality and client satisfaction.
 
 C.2 Metrics: 
 * Achieve a low MTTR score for any downtime in the technology tools we integrate, aiming for a 3-5 hour response. We want to be able to respond quickly and troubleshoot any service failures on our end to ensure client satisfaction and our service quality.
