@@ -24,7 +24,7 @@ The nature of our consulting firm requires access to the sensitive data of busin
 C.4 Ethical Safeguards:  
 * Maintain transparency with our clients to make sure that they understand how their data is collected, processed, and used.
 * Provide comprehensive security training to our employees on best security practices.
-Collect and store only the minimal amount of data required for our services.
+* Collect and store only the minimal amount of data required for our services.
 
 C.1 OKR 2: The building of a professional network with technology service providers. We want to establish partnerships with technology vendors to gain access to exclusive tools and resources we can offer during our consulting with businesses. These tools and resources include resources on both the software and hardware level.
 
