@@ -15,7 +15,7 @@ C.1 OKR 1: Expand our clientele base to include a variety of businesses across t
 
 C.2 Metrics:
 * The acquisition of at least 10 new clients from a diverse range of businesses.
-* Increase global web search traffic by 30% of Innovatech through the launching of a marketing campaign.
+* Increase global web search traffic by 30% of Innovatech Solutions through the launching of a marketing campaign.
 * Provide employee training so that at least 70% of employees are certified to handle any issues that arise with every technological service we provide.
 
 C.3 Ethical Impact(s)/Issue(s):
