@@ -12,38 +12,38 @@ Our core values include integrity, innovation, and inclusivity, with a mission t
 ## C. Strategy with Ethical Impacts AND Ethical Safeguards
 C.1 OKR 1: Expand our clientele base to include a variety of businesses across the globe.
 
-C.2 Metrics: 
-The acquisition of at least 10 new clients from a diverse range of businesses.
-Increase global web search traffic by 30% through the launching of a marketing campaign.
-Provide employee training so that at least 70% of employees are certified to handle any issues that arise with every technological service we provide.
+C.2 Metrics:
+* The acquisition of at least 10 new clients from a diverse range of businesses.
+* Increase global web search traffic by 30% through the launching of a marketing campaign.
+* Provide employee training so that at least 70% of employees are certified to handle any issues that arise with every technological service we provide.
 
 C.3 Ethical Impact(s)/Issue(s):
 The nature of our consulting firm requires access to the sensitive data of businesses that we consult with. Measures need to be taken to prevent the unauthorized access and misuse of the data that has been entrusted to us by our clients.
 
 C.4 Ethical Safeguards:  
-Maintain transparency with our clients to make sure that they understand how their data is collected, processed, and used.
-Provide comprehensive security training to our employees on best security practices.
+* Maintain transparency with our clients to make sure that they understand how their data is collected, processed, and used.
+* Provide comprehensive security training to our employees on best security practices.
 Collect and store only the minimal amount of data required for our services.
 
 C.1 OKR 2: The building of a professional network with technology service providers. We want to establish partnerships with technology vendors to gain access to exclusive tools and resources we can offer during our consulting with businesses. These tools and resources include resources on both the software and hardware level.
 
 C.2 Metrics: 
-The establishment of partnerships with at least five technology vendors.
-A 30% increase in cross-referrals with our partner service providers.
-The hosting of at least 3 industry conferences to increase our visibility in the global marketplace by at least 25%
+* The establishment of partnerships with at least five technology vendors.
+* A 30% increase in cross-referrals with our partner service providers.
+* The hosting of at least 3 industry conferences to increase our visibility in the global marketplace by at least 25%
 
 C.3 Ethical Impact(s)/Issue(s):
 Conflicts of interest when recommending specific technological solutions. We may prioritize our financial benefits and partnerships over what would be best for our clients.
 
 C.4 Ethical Safeguards:  
-Disclose to our clients the potential relationships and financial interests that may influence our decision-making
-Establish an independent review committee to evaluate our decisions of any potential conflicts and ensure the fair treatment of our clients.
+* Disclose to our clients the potential relationships and financial interests that may influence our decision-making
+* Establish an independent review committee to evaluate our decisions of any potential conflicts and ensure the fair treatment of our clients.
 
 C.1 OKR 3: Enhance our service quality and client satisfaction.
 
 C.2 Metrics: 
-Achieve a low MTTR score aiming for a 3-5 hour response. We want to be able to respond quickly and troubleshoot any service failures on our end to ensure client satisfaction and our service quality.
-Improve average client satisfaction to score at least 90% on user surveys. We want our clientele to be satisfied with the benefits of the technology solutions we provide and be more likely to recommend our services to others.
+* Achieve a low MTTR score for any downtime in the technology tools we integrate, aiming for a 3-5 hour response. We want to be able to respond quickly and troubleshoot any service failures on our end to ensure client satisfaction and our service quality.
+* Improve average client satisfaction to score at least 90% on user surveys. We want our clientele to be satisfied with the benefits of the technology solutions we provide and be more likely to recommend our services to others.
 
 C.3 Ethical Impact(s)/Issue(s):
 Transparency and accountability with the services that we provide. In our efforts to gain increased client satisfaction, we need to be careful not to neglect to inform our clients of any flaws or limitations that the services we recommend have. We must be upfront with our clients even if it may lead to a loss of a potential sale or referral.
