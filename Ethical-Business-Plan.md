@@ -26,6 +26,7 @@ C.4 Ethical Safeguards:
 * Maintain transparency with our clients to make sure that they understand how their data is collected, processed, and used.
 * Provide comprehensive security training to our employees on best security practices.
 * Collect and store only the minimal amount of data required for our services.
+* Encrypt the data collected for the use of our services
 
 ### OKR 2
 C.1: The building of a professional network with technology service providers. We want to establish partnerships with technology vendors to gain access to exclusive tools and resources we can offer during our consulting with businesses. These tools and resources include resources on both the software and hardware level.
