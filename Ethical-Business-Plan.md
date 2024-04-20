@@ -12,21 +12,7 @@ Our core values include integrity, innovation, and inclusivity, with a mission t
 
 ## C. Strategy with Ethical Impacts AND Ethical Safeguards
 ### OKR 1
-C.1: Expand our clientele base to include a variety of businesses across the globe.
-
-C.2 Metrics:
-* The acquisition of at least 10 new clients from a diverse range of businesses.
-* Increase global web search traffic by 30% of Innovatech Solutions through the launching of a marketing campaign.
-* Provide employee training so that at least 70% of employees are certified to handle any issues that arise with every technological service we provide.
-
-C.3 Ethical Impact(s)/Issue(s):
-The nature of our consulting firm requires access to the sensitive data of businesses that we consult with. Measures need to be taken to prevent the unauthorized access and misuse of the data that has been entrusted to us by our clients.
-
-C.4 Ethical Safeguards:  
-* Maintain transparency with our clients to make sure that they understand how their data is collected, processed, and used.
-* Provide comprehensive security training to our employees on best security practices.
-* Collect and store only the minimal amount of data required for our services.
-* Encrypt the data collected for the use of our services
+Over the next three years, our goal is to expand our clientele base to include a multitude of businesses in the retail, healthcare, and IT sectors across the globe. To measure our success, we are aiming to acquire at least ten new clients from each of these business sectors in the Europe, North America, and Asia regions. We will be launching a social media marketing campaign in the hopes of increasing Innovatech Solutions’ global web search traffic by at least 30%. One ethical issue we have to consider has to do with our social media marketing campaign, we have to ensure that it is fair to each region. We are going to be marketing to a very diverse demographic and we need to make sure that we are providing a fair marketing campaign to each region and not making any insensitivities to those cultures. To make sure of this, we will be establishing diversity offices to ensure that our social media marketing campaigns are inclusive, respectful, and fair in each of our marketing regions.
 
 ### OKR 2
 C.1: The building of a professional network with technology service providers. We want to establish partnerships with technology vendors to gain access to exclusive tools and resources we can offer during our consulting with businesses. These tools and resources include resources on both the software and hardware level.
@@ -44,15 +30,6 @@ C.4 Ethical Safeguards:
 * Establish an independent review committee to evaluate our decisions on any potential conflicts and ensure the fair treatment of our clients.
 
 ### OKR 3
-C.1: Enhance our service quality and client satisfaction.
+Over the next five years, our goal is to maintain a high level of service quality and customer satisfaction. To provide a metric for customer satisfaction, we will be providing user surveys to each of our clients three months after implementing our technological service. We are hoping that our overall user satisfaction score will be maintained to be at least 90%. We want our clientele to be satisfied with our services to increase the likelihood that they will recommend us to others. To measure our service quality, we will be aiming to achieve a low MTTR score for any downtime in the technological tools that we integrate. Ideally, our response time should be within three to five hours. An ethical issue we have to consider is our transparency and accountability for the services that we implement. In our efforts to improve our client satisfaction and service quality, we need to be careful that we don’t neglect to inform our clients of any flaws or limitations that the services we recommend have. Additionally, we have to make sure that we do not hide any security breaches that may occur and fix them without the client’s knowledge. To develop a safeguard against this ethical issue, we will be providing anonymous channels for employees to report any violations that go against our policy of transparency and accountability to our clients. 
 
-C.2 Metrics: 
-* Achieve a low MTTR score for any downtime in the technology tools we integrate, aiming for a 3-5 hour response. We want to be able to respond quickly and troubleshoot any service failures on our end to ensure client satisfaction and our service quality.
-* Improve average client satisfaction to score at least 90% on user surveys. We want our clientele to be satisfied with the benefits of the technology solutions we provide and be more likely to recommend our services to others.
-
-C.3 Ethical Impact(s)/Issue(s):
-Transparency and accountability with the services that we provide. In our efforts to gain increased client satisfaction, we need to be careful not to neglect to inform our clients of any flaws or limitations that the services we recommend have. We must be upfront with our clients even if it may lead to a loss of a potential sale or referral.
-
-C.4 Ethical Safeguards:  
-Provide multiple channels within our company for anonymous reports of any potential violations of dishonest treatment of our clients.
 
