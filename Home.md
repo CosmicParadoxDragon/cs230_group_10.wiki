@@ -6,3 +6,5 @@
 1. [[Ethical Business Plan]]
 2. [[Cultural Policy]]
 3. [[Ethics Policy]]
+
+Presentation: https://youtu.be/WjeCtXAikLs
