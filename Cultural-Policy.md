@@ -9,7 +9,7 @@ Similarly, we must hold to the same standard, using and integrating revolutionar
 # B. Motivation
 We love to empower and give businesses of all sizes the scalability of the latest technology, the power to compete, and the security to move forward with their vision and not have to worry about the integration that we provide.  
 
-We seek to build a level playing field for business and bring back the competitive edge that could make the difference between some companies and their rivals.  It is a frightening concept to have entrenched companies seek to maintain their dominance in the market by going wide and seeking to push out competitors by muscling out competitors when they have to compete in so many different dimensions.  We will change that. Allowing companies to go back to focusing on their cores and fundamental outputs.
+We seek to build a level playing field for business and bring back the competitive edge that could make the difference between some companies and their rivals.  It is a frightening concept to have entrenched companies seek to maintain their dominance in the market by going wide and seeking to push out competitors when they have to compete in so many different dimensions.  We will change that. Allowing companies to go back to focusing on their cores and fundamental outputs.
 
 # C. Summary
 Integrity, innovation, inclusivity, a mission to empower, reliable, security
